@@ -1,0 +1,36 @@
+
+Program received signal SIGSEGV: Segmentation fault - invalid memory reference.
+
+Backtrace for this error:
+#0  0x146f3183fadf in ???
+#1  0x146f3189a654 in ???
+#2  0x146f3189b1c8 in ???
+#3  0x146f4207ddf9 in add_x2c_matrix_to_scf_cells
+	at <cp2k>/src/x2c_relativistic_hamiltonian.F:3436
+#4  0x146f4208d733 in __x2c_relativistic_hamiltonian_MOD_add_x2c_correction_to_kinetic_matrix
+	at <cp2k>/src/x2c_relativistic_hamiltonian.F:436
+#5  0x146f411eb3e7 in __qs_core_matrices_MOD_kinetic_energy_matrix
+	at <cp2k>/src/qs_core_matrices.F:584
+#6  0x146f411e6655 in __qs_core_hamiltonian_MOD_build_core_hamiltonian_matrix
+	at <cp2k>/src/qs_core_hamiltonian.F:336
+#7  0x146f412bde71 in qs_energies_init_hamiltonians
+	at <cp2k>/src/qs_energy_init.F:342
+#8  0x146f412be798 in __qs_energy_init_MOD_qs_energies_init
+	at <cp2k>/src/qs_energy_init.F:121
+#9  0x146f412bd0af in __qs_energy_MOD_qs_energies
+	at <cp2k>/src/qs_energy.F:109
+#10  0x146f404f0421 in __force_env_methods_MOD_force_env_calc_energy_force
+	at <cp2k>/src/force_env_methods.F:309
+#11  0x146f434e693b in cp2k_run
+	at <cp2k>/src/start/cp2k_runs.F:346
+#12  0x146f434e83a4 in __cp2k_runs_MOD_run_input
+	at <cp2k>/src/start/cp2k_runs.F:969
+#13  0x4041c3 in cp2k
+	at <cp2k>/src/start/cp2k.F:408
+#14  0x4022ee in main
+	at <cp2k>/src/start/cp2k.F:44
+srun: error: <node>: task 0: Exited with exit code 139
+srun: Terminating STEP
+[2026-12-31T03:09:46.979] error: *** STEP ON <node> CANCELLED AT 2026-12-31T03:09:46 DUE TO TASK FAILURE ***
+srun: error: <node>: tasks 1-15: Terminated
+srun: Force Terminated STEP

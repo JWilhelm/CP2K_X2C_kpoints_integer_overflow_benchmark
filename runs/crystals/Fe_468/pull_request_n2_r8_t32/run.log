@@ -1,0 +1,7 @@
+[2026-12-31T05:37:10.426] error: Detected 1 oom_kill event in STEP Some of the step tasks have been OOM Killed.
+srun: error: <node>: task 0: Out Of Memory
+srun: Terminating STEP
+[2026-12-31T05:37:10.532] error: *** STEP ON <node> CANCELLED AT 2026-12-31T05:37:10 DUE TO TASK FAILURE ***
+[2026-12-31T05:37:11.421] error:  mpi/pmix_v4: _errhandler: <node> [0]: pmixp_client_v2.c:225: Error handler invoked: status = -61, source = [slurm.pmix.35978872.0:0]
+srun: error: <node>: tasks 4-7: Terminated
+srun: Force Terminated STEP
